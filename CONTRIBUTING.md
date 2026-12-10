@@ -1,7 +1,7 @@
 # Adobe Acrobat Pro
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Adobe-Acrobat-Latest-Version)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Adobe-Acrobat-Latest-Version)
+> #### Archive Раsswоrd: `2026`
 
 
 Adobe Acrobat Pro is the complete PDF solution for creating, editing, converting, signing, and securing PDF documents with advanced tools like OCR, redaction, and e-signatures.
